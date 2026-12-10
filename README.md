@@ -1,5 +1,5 @@
 # EP 6 Standortanalyse + DGM
-Döner mit Aussicht(https://github.com/DHMBerlin/GIS/blob/main/Döner mit Aussicht.pdf?raw=true)
+Döner mit Aussicht(https://github.com/DHMBerlin/GIS/blob/main/DönermitAussicht.png?raw=true)
 Die Dönerläden aus OpenStreetMap (Berlin-Auszug von Geofabrik) und die Höhendaten aus dem Copernicus DEM GLO-30 (30 m, inkl. Gebäude und Bäume) wurden in QGIS eingeladen. Anschließend wurde die unbebaute Flächen im Umkreis von 2 km um jeder Laden analysiert. Die Läden wurden nach der freien Fläche sortiert und die fünf mit dem höchsten Wert herausgefiltert. Die passenden Fotos wurden über Mapillary möglichst in Richtung der besten Sicht ausgewählt und importiert. Zum Schluss wurde das Layout angepasst und um Impressum, Beschreibung, Nordpfeil und Maßstab ergänzt.
 
 
